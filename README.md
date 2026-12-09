@@ -123,7 +123,7 @@ Replace with your own repositories, for example:
   <a href="https://www.linkedin.com/in/ali-reza-sharifi-070237266/">
     <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff"/>
   </a>
-  <a href="https://twitter.com/01alireza">
+  <a href="https://twitter.com/0_1alireza">
     <img src="https://img.shields.io/badge/Twitter-0d1117?style=for-the-badge&logo=twitter&logoColor=58a6ff"/>
   </a>
   <a href="mailto:alireza.sharifi889@gmail.com">
