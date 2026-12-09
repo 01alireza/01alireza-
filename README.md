@@ -2,10 +2,11 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00FF88&center=true&vCenter=true&width=720&lines=Think+like+an+attacker.+Build+like+a+defender.;MSc+Eng.+Computer+Security+%40+BTH;Network+security+%7C+Pentesting+%7C+Secure+development;Interested+in+OT+%2F+industrial+IT+security)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00FF88&center=true&vCenter=true&width=760&lines=Think+like+an+attacker.+Build+like+a+defender.;MSc+Eng.+Computer+Security+%40+BTH;Network+security+%7C+Pentesting+%7C+Secure+development;Interested+in+OT+%2F+industrial+IT+security)](https://git.io/typing-svg)
 
 ![Status](https://img.shields.io/badge/status-open__to__opportunities-00ff88?style=flat-square&labelColor=0d1117)
 ![Location](https://img.shields.io/badge/location-Blekinge%2C_Sweden-58a6ff?style=flat-square&labelColor=0d1117)
+![Focus](https://img.shields.io/badge/focus-IT_%26_OT_security-00ff88?style=flat-square&labelColor=0d1117)
 ![Profile views](https://komarev.com/ghpvc/?username=01alireza&color=00ff88&style=flat-square&label=profile+views&labelColor=0d1117)
 
 </div>
@@ -25,6 +26,17 @@ languages:  [Swedish, English, Persian]
 mindset:    "Break it, understand it, fix it, document it."
 ```
 
+```bash
+alireza@kali:~$ cat /etc/motd
+```
+
+```text
+┌──────────────────────────────────────────────────────────┐
+│  "Security is not a product, it's a process."            │
+│                                        — Bruce Schneier  │
+└──────────────────────────────────────────────────────────┘
+```
+
 ---
 
 ## 🛡️ Focus Areas
@@ -32,6 +44,36 @@ mindset:    "Break it, understand it, fix it, document it."
 | 🔓 Offensive Security | 🌐 Network Security | 🧬 Secure Development | 🏭 Critical Infrastructure |
 |:---:|:---:|:---:|:---:|
 | Web app pentesting<br>Vulnerability analysis<br>CTF challenges | TCP/IP, firewalls<br>IDS/IPS, VPN<br>Segmentation | OWASP Top 10<br>Security scanning<br>LLM/AI integration | Availability & robustness<br>Hardening<br>Risk & threat modeling |
+
+### 🔁 How I approach a security assessment
+
+```mermaid
+flowchart LR
+    A[🔎 Recon] --> B[📡 Scan]
+    B --> C[🧪 Analyze]
+    C --> D[💥 Exploit]
+    D --> E[📝 Report]
+    E --> F[🛠️ Remediate]
+    F -.re-test.-> B
+
+    style A fill:#0d1117,stroke:#00ff88,color:#00ff88
+    style B fill:#0d1117,stroke:#00ff88,color:#00ff88
+    style C fill:#0d1117,stroke:#58a6ff,color:#58a6ff
+    style D fill:#0d1117,stroke:#ff5555,color:#ff5555
+    style E fill:#0d1117,stroke:#58a6ff,color:#58a6ff
+    style F fill:#0d1117,stroke:#00ff88,color:#00ff88
+```
+
+### 🔺 Why OT/ICS security interests me
+
+In industrial environments the priorities flip compared to traditional IT:
+
+| | 🏢 IT | 🏭 OT |
+|:--|:--:|:--:|
+| **1st priority** | Confidentiality | **Availability** |
+| **2nd priority** | Integrity | Integrity |
+| **3rd priority** | Availability | Confidentiality |
+| **Typical goal** | Protect data | Keep production safe & running |
 
 ---
 
@@ -58,6 +100,48 @@ mindset:    "Break it, understand it, fix it, document it."
 <p>
   <img src="https://skillicons.dev/icons?i=linux,mongodb,mysql,postgres&theme=dark" />
 </p>
+
+---
+
+## 🎓 Background
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏫 Education
+**MSc Eng. in Computer Security**
+Blekinge Institute of Technology (BTH)
+`2022 → 2027 (expected)`
+
+</td>
+<td width="50%" valign="top">
+
+### 💼 Experience
+**Project with Knowit** `2026`
+Security analysis & scanning, secure development, AI/LLM component integration
+
+**Document management system** `BTH`
+Team project: features, testing and QA
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📚 Study areas in my programme</b></summary>
+
+<br>
+
+- 🌐 Network security
+- 🔐 Cryptography
+- 🕵️ Digital forensics
+- 🏭 Security in critical infrastructure
+- 🐧 Operating systems
+- 🗄️ Database technology
+- 💻 Secure programming
+
+</details>
 
 ---
 
@@ -116,7 +200,11 @@ Replace with your own repositories, for example:
 
 ## 🤝 Open a Connection
 
-<p align="center">
+<div align="center">
+
+*Looking for an IT/OT security role, internship or collaboration? Let's talk.*
+
+<p>
   <a href="https://github.com/01alireza">
     <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00ff88"/>
   </a>
@@ -130,6 +218,8 @@ Replace with your own repositories, for example:
     <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff88"/>
   </a>
 </p>
+
+</div>
 
 ---
 
