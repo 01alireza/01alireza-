@@ -179,22 +179,14 @@ Replace with your own repositories, for example:
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=01alireza&theme=merko&hide_border=true&background=0d1117&stroke=00ff88&ring=00ff88&fire=58a6ff&currStreakLabel=00ff88"/>
+  <img src="https://streak-stats.demolab.com/?user=01alireza&theme=merko&hide_border=true&background=0d1117&stroke=00ff88&ring=00ff88&fire=58a6ff&currStreakLabel=00ff88"/>
 </div>
-
----
-
-## 🏆 Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=01alireza&theme=matrix&no-frame=true&no-bg=true&margin-w=6&row=1"/>
+
+![Followers](https://img.shields.io/github/followers/01alireza?style=for-the-badge&logo=github&logoColor=00ff88&labelColor=0d1117&color=00ff88)
+
 </div>
-
----
-
-## 📈 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=01alireza&theme=react-dark&bg_color=0d1117&color=00ff88&line=00ff88&point=58a6ff&area=true&hide_border=true" width="100%"/>
 
 ---
 
